@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hexwright</title>
+<meta name="description" content="Paint or generate a fantasy hex map with coastlines, rivers, roads and named towns, then export it for your next campaign.">
+<meta property="og:title" content="Hexwright">
+<meta property="og:description" content="Paint or generate a fantasy hex map with coastlines, rivers, roads and named towns, then export it for your next campaign.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/hexwright/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/hexwright/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3F6B4F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="m" role="img" aria-label="Fantasy hex map"></canvas><aside><h1>Hexwright</h1><button class="w r" id="gen">Raise a new land</button><label>Sea level<input type="range" id="sea" min="20" max="70" value="44"></label><h2>Paint</h2><div class="b" id="br"></div><h2>Place</h2><div class="b" id="pl"></div><h2>Title</h2><input type="text" id="ti" aria-label="Map title"><button class="w" id="nm">Another name</button><h2>Journey</h2><p id="jr">Choose Measure, then tap two hexes.</p><button class="w" id="ex">Export PNG</button></aside>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
